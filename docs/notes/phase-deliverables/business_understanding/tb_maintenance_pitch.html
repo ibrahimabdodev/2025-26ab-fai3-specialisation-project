@@ -1,0 +1,439 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TB Predictive Maintenance Pitch</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #1e3c72, #2a5298);
+            color: white;
+            overflow: hidden;
+            height: 100vh;
+        }
+        
+        .presentation {
+            height: 100vh;
+            display: flex;
+            flex-direction: column;
+        }
+        
+        .slide {
+            display: none;
+            flex: 1;
+            padding: 60px;
+            justify-content: center;
+            align-items: flex-start;
+            flex-direction: column;
+        }
+        
+        .slide.active {
+            display: flex;
+        }
+        
+        .slide h1 {
+            font-size: 3em;
+            margin-bottom: 40px;
+            color: #ffd700;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+        }
+        
+        .slide h2 {
+            font-size: 2.5em;
+            margin-bottom: 30px;
+            color: #87ceeb;
+            border-bottom: 3px solid #ffd700;
+            padding-bottom: 10px;
+        }
+        
+        .slide h3 {
+            font-size: 1.8em;
+            margin-bottom: 20px;
+            color: #98fb98;
+        }
+        
+        .slide p, .slide li {
+            font-size: 1.3em;
+            line-height: 1.6;
+            margin-bottom: 15px;
+        }
+        
+        .slide ul {
+            margin-left: 30px;
+            margin-bottom: 25px;
+        }
+        
+        .slide li {
+            margin-bottom: 12px;
+        }
+        
+        .highlight {
+            background-color: rgba(255, 215, 0, 0.2);
+            padding: 5px 10px;
+            border-radius: 5px;
+            font-weight: bold;
+        }
+        
+        .metric {
+            background-color: rgba(135, 206, 235, 0.2);
+            padding: 10px 15px;
+            border-radius: 8px;
+            margin: 10px 0;
+            border-left: 4px solid #87ceeb;
+        }
+        
+        .navigation {
+            position: fixed;
+            bottom: 30px;
+            right: 30px;
+            display: flex;
+            gap: 15px;
+            z-index: 1000;
+        }
+        
+        .nav-btn {
+            background-color: #ffd700;
+            color: #1e3c72;
+            border: none;
+            padding: 12px 20px;
+            border-radius: 25px;
+            cursor: pointer;
+            font-size: 1em;
+            font-weight: bold;
+            transition: all 0.3s ease;
+        }
+        
+        .nav-btn:hover {
+            background-color: #ffed4e;
+            transform: translateY(-2px);
+        }
+        
+        .nav-btn:disabled {
+            background-color: #666;
+            color: #ccc;
+            cursor: not-allowed;
+            transform: none;
+        }
+        
+        .slide-counter {
+            position: fixed;
+            top: 30px;
+            right: 30px;
+            background-color: rgba(0,0,0,0.3);
+            padding: 10px 20px;
+            border-radius: 20px;
+            font-size: 1.1em;
+        }
+        
+        .two-column {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 40px;
+            width: 100%;
+        }
+        
+        .problem-box {
+            background-color: rgba(255, 69, 69, 0.1);
+            border-left: 5px solid #ff4545;
+            padding: 20px;
+            border-radius: 5px;
+            margin: 20px 0;
+        }
+        
+        .solution-box {
+            background-color: rgba(152, 251, 152, 0.1);
+            border-left: 5px solid #98fb98;
+            padding: 20px;
+            border-radius: 5px;
+            margin: 20px 0;
+        }
+        
+        .scope-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 30px;
+            margin-top: 20px;
+        }
+        
+        .scope-box {
+            padding: 20px;
+            border-radius: 10px;
+            border: 2px solid;
+        }
+        
+        .included {
+            border-color: #98fb98;
+            background-color: rgba(152, 251, 152, 0.1);
+        }
+        
+        .excluded {
+            border-color: #ff6b6b;
+            background-color: rgba(255, 107, 107, 0.1);
+        }
+    </style>
+</head>
+<body>
+    <div class="presentation">
+        <div class="slide-counter">
+            <span id="current-slide">1</span> / <span id="total-slides">6</span>
+        </div>
+        
+        
+        <!-- Slide 1: Title -->
+        <div class="slide active">
+            <h1>TB Van Tilburg-Bastianen</h1>
+            <h2>Predictive Truck Maintenance</h2>
+            <div style="margin-top: 50px;">
+                <p style="font-size: 1.5em; font-style: italic;">Transforming Reactive Repairs into Predictive Insights</p>
+                <p style="margin-top: 30px; font-size: 1.2em;">Group Pitch | Data & AI Project</p>
+            </div>
+        </div>
+        
+        <!-- Slide 2: Problem Statement -->
+        <div class="slide">
+            <h2>The Problem</h2>
+            <div class="problem-box">
+                <p><strong>Van Tilburg-Bastianen</strong> - Europe's largest DAF dealer - faces costly and disruptive truck failures that could be prevented through better maintenance timing.</p>
+            </div>
+            
+            <h3>Current Challenges:</h3>
+            <ul>
+                <li><span class="highlight">Unexpected breakdowns</span> causing operational disruptions</li>
+                <li><span class="highlight">Expensive emergency repairs</span> instead of planned maintenance</li>
+                <li><span class="highlight">Lost customer revenue</span> and reduced trust</li>
+                <li><span class="highlight">Reactive maintenance approach</span> despite 20 years of historical data</li>
+            </ul>
+            
+            <div class="solution-box" style="margin-top: 30px;">
+                <p><strong>Core Challenge:</strong> Transform scattered data across SQL databases, PDF reports, Excel files, RDW data, and limited rFMS telematics into actionable predictive insights.</p>
+            </div>
+        </div>
+        
+        <!-- Slide 3: Business Context -->
+        <div class="slide">
+            <h2>Business Context & Research</h2>
+            <div class="two-column">
+                <div>
+                    <h3>TB Profile</h3>
+                    <ul>
+                        <li>91-year-old Dutch family business</li>
+                        <li>Largest DAF dealer in Netherlands</li>
+                        <li>Top-5 DAF dealer in Europe</li>
+                        <li>700+ employees across 20+ locations</li>
+                        <li>DAF Dealer of the Year 2024</li>
+                    </ul>
+                    
+                    <h3>Technical Constraints</h3>
+                    <ul>
+                        <li>Limited rFMS coverage (remote Fleet Management System)</li>
+                        <li>Heterogeneous data sources</li>
+                        <li>GDPR compliance across 3 countries</li>
+                        <li>Monthly automation scope only</li>
+                    </ul>
+                </div>
+                <div>
+                    <h3>Industry Benchmarks</h3>
+                    <div class="metric">
+                        <strong>Volvo/Scania/Mercedes:</strong><br>
+                        • 10-15% maintenance cost reduction<br>
+                        • 8% uptime improvement<br>
+                        • 20% fewer roadside breakdowns<br>
+                        • 12% overall maintenance savings
+                    </div>
+                    
+                    <h3>Current Systems</h3>
+                    <ul>
+                        <li>DAF DAVIE diagnostic tools</li>
+                        <li>SQL databases & Excel files</li>
+                        <li>RDW API access</li>
+                        <li>Limited rFMS telematics</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Slide 4: Scope & Stakeholders -->
+        <div class="slide">
+            <h2>Project Scope & Stakeholder Impact</h2>
+            
+            <div class="scope-grid">
+                <div class="scope-box included">
+                    <h3 style="color: #98fb98;">✓ Included</h3>
+                    <ul>
+                        <li>Monthly automated workflow</li>
+                        <li>Multi-source data integration</li>
+                        <li>Risk identification & scoring</li>
+                        <li>Prioritized maintenance lists</li>
+                        <li>Focused truck segment approach</li>
+                    </ul>
+                </div>
+                
+                <div class="scope-box excluded">
+                    <h3 style="color: #ff6b6b;">✗ Excluded</h3>
+                    <ul>
+                        <li>Real-time execution</li>
+                        <li>Non-DAF truck brands</li>
+                        <li>New hardware installation</li>
+                        <li>Complete process overhaul</li>
+                        <li>Driver behavior modification</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div style="margin-top: 30px;">
+                <h3>Key Stakeholders</h3>
+                <div class="two-column">
+                    <div>
+                        <strong>Primary:</strong>
+                        <ul>
+                            <li>TB mechanics & maintenance teams</li>
+                            <li>TB fleet managers</li>
+                            <li>Transport entrepreneurs (customers)</li>
+                        </ul>
+                    </div>
+                    <div>
+                        <strong>Success Metrics:</strong>
+                        <div class="metric">
+                            <strong>€250/month/truck</strong> cost savings<br>
+                            <strong>Measurable reduction</strong> in flagged vehicle failures<br>
+                            <strong>Automated scheduling</strong> adoption
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Slide 5: Approach -->
+        <div class="slide">
+            <h2>Next Steps & Approach</h2>
+            
+            <div class="two-column">
+                <div>
+                    <h3>Immediate Steps</h3>
+                    <ol style="font-size: 1.2em; line-height: 1.8;">
+                        <li><span class="highlight">Data source assessment</span> and integration architecture</li>
+                        <li><span class="highlight">Historical failure analysis</span> across truck segments</li>
+                        <li><span class="highlight">Feature engineering</span> from combined data sources</li>
+                        <li><span class="highlight">Prototype development</span> with validation</li>
+                        <li><span class="highlight">Pilot implementation</span> with select fleet</li>
+                    </ol>
+                </div>
+                <div>
+                    <h3>Methodology</h3>
+                    <div class="solution-box">
+                        <p><strong>Data Integration:</strong> ETL pipelines for SQL/PDF/Excel/RDW/rFMS unification</p>
+                    </div>
+                    <div class="solution-box">
+                        <p><strong>ML Approach:</strong> Risk scoring algorithms with explainable predictions</p>
+                    </div>
+                    <div class="solution-box">
+                        <p><strong>Validation:</strong> Historical data testing against known failure patterns</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div style="margin-top: 40px; text-align: center;">
+                <p style="font-size: 1.4em; color: #ffd700;"><strong>Goal: Transform TB from reactive to predictive maintenance by leveraging 20 years of historical data</strong></p>
+            </div>
+        </div>
+        
+        <!-- Slide 6: Q&A -->
+        <div class="slide">
+            <h1 style="text-align: center; margin-top: 200px;">Questions & Discussion</h1>
+            <p style="text-align: center; font-size: 1.5em; margin-top: 50px;">Thank you for your attention</p>
+            <div style="text-align: center; margin-top: 100px; font-size: 1.2em; opacity: 0.8;">
+                <p>TB Van Tilburg-Bastianen | Predictive Truck Maintenance</p>
+                <p>Data & AI Project Group</p>
+            </div>
+        </div>
+        
+        <div class="navigation">
+            <button class="nav-btn" id="prev-btn" onclick="changeSlide(-1)" disabled>Previous</button>
+            <button class="nav-btn" id="next-btn" onclick="changeSlide(1)">Next</button>
+        </div>
+    </div>
+    
+    <script>
+        let currentSlide = 0;
+        const slides = document.querySelectorAll('.slide');
+        const totalSlides = slides.length;
+        let timerRunning = false;
+        let startTime = null;
+        let timerInterval = null;
+        
+        document.getElementById('total-slides').textContent = totalSlides;
+        
+        function showSlide(n) {
+            slides[currentSlide].classList.remove('active');
+            currentSlide = n;
+            
+            if (currentSlide >= totalSlides) currentSlide = totalSlides - 1;
+            if (currentSlide < 0) currentSlide = 0;
+            
+            slides[currentSlide].classList.add('active');
+            document.getElementById('current-slide').textContent = currentSlide + 1;
+            
+            // Update navigation buttons
+            document.getElementById('prev-btn').disabled = currentSlide === 0;
+            document.getElementById('next-btn').disabled = currentSlide === totalSlides - 1;
+        }
+        
+        function changeSlide(direction) {
+            showSlide(currentSlide + direction);
+        }
+        
+        function toggleTimer() {
+            if (!timerRunning) {
+                startTime = Date.now();
+                timerInterval = setInterval(updateTimer, 1000);
+                timerRunning = true;
+                document.querySelector('.navigation button:last-child').textContent = 'Stop Timer';
+            } else {
+                clearInterval(timerInterval);
+                timerRunning = false;
+                document.querySelector('.navigation button:last-child').textContent = 'Start Timer';
+            }
+        }
+        
+        function updateTimer() {
+            if (startTime) {
+                const elapsed = Math.floor((Date.now() - startTime) / 1000);
+                const minutes = Math.floor(elapsed / 60);
+                const seconds = elapsed % 60;
+                document.getElementById('timer').textContent = 
+                    `Time: ${minutes}:${seconds.toString().padStart(2, '0')}`;
+                
+                // Highlight when approaching 5 minutes
+                if (elapsed >= 4 * 60) { // 4 minutes
+                    document.getElementById('timer').style.backgroundColor = 'rgba(255, 69, 69, 0.2)';
+                    document.getElementById('timer').style.borderColor = '#ff4545';
+                }
+            }
+        }
+        
+        // Keyboard navigation
+        document.addEventListener('keydown', function(e) {
+            if (e.key === 'ArrowRight' || e.key === ' ') {
+                e.preventDefault();
+                changeSlide(1);
+            } else if (e.key === 'ArrowLeft') {
+                e.preventDefault();
+                changeSlide(-1);
+            } else if (e.key === 'Home') {
+                e.preventDefault();
+                showSlide(0);
+            } else if (e.key === 'End') {
+                e.preventDefault();
+                showSlide(totalSlides - 1);
+            }
+        });
+    </script>
+</body>
+</html>

@@ -1,0 +1,315 @@
+{
+  "metadata": {
+    "assessment_timestamp": "2025-10-23T11:44:31.105454",
+    "file_path": "C:/Users/fireh/Desktop/TB-truck-data/combined_fleet_fuel_reports.csv",
+    "file_size_mb": 15.65
+  },
+  "dataset_overview": {
+    "total_rows": 50691,
+    "total_columns": 113,
+    "memory_usage_mb": 78.14
+  },
+  "overall_score": 51.56,
+  "score_rating": "🔴 POOR",
+  "dimension_scores": {
+    "ACCURACY": {
+      "score": 85,
+      "weight": 0.15,
+      "weighted_score": 12.75
+    },
+    "AVAILABILITY": {
+      "score": 100,
+      "weight": 0.1,
+      "weighted_score": 10.0
+    },
+    "COMPLETENESS": {
+      "score": 0,
+      "weight": 0.2,
+      "weighted_score": 0.0
+    },
+    "CONSISTENCY": {
+      "score": 0,
+      "weight": 0.12,
+      "weighted_score": 0.0
+    },
+    "INTEGRITY": {
+      "score": 46,
+      "weight": 0.12,
+      "weighted_score": 5.52
+    },
+    "REASONABLENESS": {
+      "score": 60,
+      "weight": 0.1,
+      "weighted_score": 6.0
+    },
+    "TIMELINESS": {
+      "score": 100,
+      "weight": 0.08,
+      "weighted_score": 8.0
+    },
+    "UNIQUENESS": {
+      "score": 63,
+      "weight": 0.08,
+      "weighted_score": 5.04
+    },
+    "VALIDITY": {
+      "score": 85,
+      "weight": 0.05,
+      "weighted_score": 4.25
+    }
+  },
+  "dimension_details": {
+    "ACCURACY": {
+      "definition": "Closeness of data values to real values / source of truth",
+      "score": 85,
+      "critical_issues": [],
+      "warnings": [
+        "⚠️ Extremely high fuel consumption in 'Verbruik_(liter/100km)': 783 records (>100 L/100km)",
+        "⚠️ Extremely high fuel consumption in 'Stationa_ir_verbruik_met_PTO_(l/hr)': 16 records (>100 L/100km)",
+        "⚠️ Extremely high fuel consumption in 'Verbruik_te_brandst_of_(l)': 185 records (>100 L/100km)"
+      ],
+      "positive_findings": []
+    },
+    "AVAILABILITY": {
+      "definition": "Data source available for usage with no access issues",
+      "score": 100,
+      "critical_issues": [],
+      "warnings": [],
+      "positive_findings": [
+        "✅ File is accessible (15.65 MB)",
+        "✅ Dataset contains 50,691 records",
+        "✅ 113 columns accessible"
+      ]
+    },
+    "COMPLETENESS": {
+      "definition": "All required records and values present with no missing information",
+      "score": 0,
+      "critical_issues": [
+        "❌ CRITICAL: 'Voertuignaam' is 0.1% empty",
+        "❌ CRITICAL: 'Kenteken' is 8.6% empty",
+        "❌ Column 'Gemidd_elde_snelhei_d_(km/h)' is 50.5% empty (essentially missing)",
+        "❌ Column 'Aanta_l_ritten' is 64.5% empty (essentially missing)",
+        "❌ Column 'Gemidd_elde_gewich_t_(t)' is 65.2% empty (essentially missing)",
+        "❌ Column 'Brandst_ofverbr_uik_(l/100_km)' is 80.5% empty (essentially missing)",
+        "❌ Column 'Duur_PTO_(%)' is 58.0% empty (essentially missing)",
+        "❌ Column 'Duur_abrupt_remmen_(%)' is 55.7% empty (essentially missing)",
+        "❌ Column 'Afstan_d_cruisec_ontrol_30-50_km/h_(%)' is 52.1% empty (essentially missing)",
+        "❌ Column 'Afstand_cruisec_ontrol_>_75_km/h_(%)' is 73.5% empty (essentially missing)",
+        "❌ Column 'Brands_tofverb_ruik_CC_(l/100_km)' is 65.6% empty (essentially missing)",
+        "❌ Column 'Brandst_ofverbr_uik_CC_niet_actief_(l/100_km)' is 80.6% empty (essentially missing)",
+        "❌ Column 'DPA-_anticip_atiesco_re_(%)' is 53.6% empty (essentially missing)",
+        "❌ Column 'DPA-_remsco_re_(%)' is 71.1% empty (essentially missing)",
+        "❌ Column 'Afstand_cruisec_ontrol_50-75_km/h_(%)' is 77.8% empty (essentially missing)",
+        "❌ Column 'Gemid_delde_snelhei_d_(km/h)' is 76.8% empty (essentially missing)",
+        "❌ Column 'Aant_al_ritte_n' is 78.7% empty (essentially missing)",
+        "❌ Column 'Gemid_delde_gewich_t_(t)' is 65.0% empty (essentially missing)",
+        "❌ Column 'Brandst_ofverbr_uik_(l/100k_m)' is 71.7% empty (essentially missing)",
+        "❌ Column 'Duur_station_air_(%)' is 65.5% empty (essentially missing)",
+        "❌ Column 'PTO_Durati_on(%)' is 64.7% empty (essentially missing)",
+        "❌ Column 'Duur_PTO_(%)_(uu:mm)' is 63.7% empty (essentially missing)",
+        "❌ Column 'Duur_abrupt_remme_n_(%)' is 51.1% empty (essentially missing)",
+        "❌ Column 'Duur_zwaar_gasped_aalgeb_ruik_(%)' is 82.8% empty (essentially missing)",
+        "❌ Column 'Afsta_nd_cruise_contro_l_30-_50_km/h_(%)' is 92.6% empty (essentially missing)",
+        "❌ Column 'Brands_tofver_bruik_CC_(l/100k_m)' is 73.7% empty (essentially missing)",
+        "❌ Column 'Brandst_ofverbr_uik_CC_niet_actief_(l/100k_m)' is 77.7% empty (essentially missing)",
+        "❌ Column 'DPA-_anticipa_tiescore_(%)' is 74.3% empty (essentially missing)",
+        "❌ Column 'Statio_nair_verbru_ik_met_PTO_(l/hr)' is 81.7% empty (essentially missing)",
+        "❌ Column 'Gemid_delde_snelhe_id_(km/h)' is 76.4% empty (essentially missing)",
+        "❌ Column 'Aan_tal_ritt_en' is 96.0% empty (essentially missing)",
+        "❌ Column 'Brandst_ofverbru_ik_(l/100km_)' is 76.9% empty (essentially missing)",
+        "❌ Column 'Duur_abrupt_remm_en_(%)' is 96.9% empty (essentially missing)",
+        "❌ Column 'Duur_zwaar_gaspe_daalge_bruik_(%)' is 82.7% empty (essentially missing)",
+        "❌ Column 'Brandst_ofverbru_ik_CC_niet_actief_(l/100km_)' is 76.9% empty (essentially missing)",
+        "❌ Column 'DPA-_anticip_atiesc_ore_(%)' is 88.8% empty (essentially missing)",
+        "❌ Column 'Statio_nair_PTO_%' is 77.2% empty (essentially missing)",
+        "❌ Column 'Stationa_ir_verbruik_met_PTO_(l/hr)' is 89.4% empty (essentially missing)",
+        "❌ Column 'Afstand_cruisec_ontrol_30-50_km/h_(%)' is 81.9% empty (essentially missing)",
+        "❌ Column 'Gemidd_elde_gewicht_(t)' is 73.5% empty (essentially missing)",
+        "❌ Column 'Brandst_ofverbr_uik_CC_(l/100_km)' is 93.1% empty (essentially missing)",
+        "❌ Column 'DPA-_anticipa_tiescor_e_(%)' is 87.3% empty (essentially missing)",
+        "❌ Column 'Max._snelheid_(km/h)' is 79.4% empty (essentially missing)",
+        "❌ Column 'Aantal_ritten' is 79.2% empty (essentially missing)",
+        "❌ Column 'Afstand_cruiseco_ntrol_50-75_km/h_(%)' is 86.6% empty (essentially missing)",
+        "❌ Column 'Afstand_cruiseco_ntrol_>_75_km/h_(%)' is 81.0% empty (essentially missing)",
+        "❌ Column 'Brandst_ofverbr_uik_CC_(l/100k_m)' is 80.5% empty (essentially missing)",
+        "❌ Column 'Stationa_ir_zonder_PTO_(%)' is 79.0% empty (essentially missing)",
+        "❌ Column 'Aan_tal_ritte_n' is 91.5% empty (essentially missing)",
+        "❌ Column 'Afsta_nd_cruise_contr_ol_30-_50_km/h_(%)' is 86.8% empty (essentially missing)",
+        "❌ Column 'DPA-_remsc_ore_(%)' is 96.5% empty (essentially missing)",
+        "❌ Column 'Brandst_ofverbru_ik_(l/100_km)' is 79.5% empty (essentially missing)",
+        "❌ Column 'Brandst_ofverbru_ik_CC_niet_actief_(l/100_km)' is 78.6% empty (essentially missing)",
+        "❌ Column 'Aant_al_ritten' is 94.0% empty (essentially missing)",
+        "❌ Column 'Afgeleg_de_afstand_per_dag_(km)' is 95.2% empty (essentially missing)",
+        "❌ Column 'Verbruik_te_brandst_of_(l)' is 98.4% empty (essentially missing)",
+        "❌ Column 'Brands_tofverb_ruik_(l/100_km)' is 99.3% empty (essentially missing)",
+        "❌ Column 'Duur_stationai_r_(%)' is 99.3% empty (essentially missing)",
+        "❌ Column 'Station_air_verbruik_met_PTO_(l/hr)' is 93.5% empty (essentially missing)",
+        "❌ Column 'Brands_tofverb_ruik_CC_(l/100k_m)' is 92.3% empty (essentially missing)",
+        "❌ Column 'Stati_onair_verbr_uik_met_PTO_(l/hr)' is 97.8% empty (essentially missing)",
+        "❌ Column 'Brandst_ofverbru_ik_CC_niet_actief_(l/100k_m)' is 93.0% empty (essentially missing)",
+        "❌ Column 'Afstan_d_cruise_contro_l_30-50_km/h_(%)' is 97.9% empty (essentially missing)",
+        "❌ Column 'Stati_onair_PTO_%' is 97.8% empty (essentially missing)",
+        "❌ Column 'St_ati_on_air_ve_rb_rui_k_m_et_PT_O_(l/_hr_)' is 97.5% empty (essentially missing)",
+        "❌ Column 'Gemid_delde_verkee_rsclass_ificatie' is 99.4% empty (essentially missing)",
+        "❌ Column 'Gemidd_elde_verkeer_sclassif_icatie' is 99.2% empty (essentially missing)",
+        "❌ Column 'Statio_nair_verbr_uik_met_PTO_(l/hr)' is 98.6% empty (essentially missing)",
+        "❌ Column 'Brandst_ofverbru_ik_(l/100k_m)' is 99.0% empty (essentially missing)",
+        "❌ Column 'Afstand_cruiseco_ntrol_30-50_km/h_(%)' is 95.2% empty (essentially missing)",
+        "❌ Column 'Afstan_d_cruise_contro_l_30-_50_km/h_(%)' is 97.9% empty (essentially missing)",
+        "❌ Column 'Brandstof_verbruik_(l/100km)' is 98.2% empty (essentially missing)",
+        "❌ Column 'Brandstof_verbruik_CC_niet_actief_(l/100km)' is 98.2% empty (essentially missing)",
+        "❌ Column 'Brandst_ofverbr_uik_(liter/10_0km)' is 99.2% empty (essentially missing)",
+        "❌ Column 'Duur_stationa_ir_(%)_(hh:mm_)' is 99.2% empty (essentially missing)",
+        "❌ Column 'Brands_tofverb_ruik_CC_(liter/1_00km)' is 99.2% empty (essentially missing)",
+        "❌ Column 'Brandst_ofverbr_uik_CC_niet_actief_(liter/10_0km)' is 99.2% empty (essentially missing)",
+        "❌ Column 'Stationai_r_PTO_(uu:mm:s_s)_(hh:mm)' is 99.2% empty (essentially missing)",
+        "❌ Column 'Stationai_r_zonder_PTO_(uu:mm:s_s)_(hh:mm)' is 99.2% empty (essentially missing)",
+        "❌ Column 'Station_air_verbrui_k_met_PTO_(liter/1_00km)' is 99.2% empty (essentially missing)",
+        "❌ Column 'CO2-emissie_(gr/km)' is 98.9% empty (essentially missing)",
+        "❌ Column 'Brandstof_verbruik_(l/100_km)' is 99.6% empty (essentially missing)",
+        "❌ Column 'Brandstof_verbruik_CC_niet_actief_(l/100_km)' is 99.6% empty (essentially missing)",
+        "❌ Column 'PTO_Duratio_n(%)' is 99.3% empty (essentially missing)",
+        "❌ Column 'Afsta_nd_cruis_econt_rol_30-50_km/h_(%)' is 99.3% empty (essentially missing)",
+        "❌ Column 'Afstan_d_cruise_contro_l_50-75_km/h_(%)' is 99.3% empty (essentially missing)",
+        "❌ Column 'Afstan_d_cruise_contro_l_>_75_km/h_(%)' is 99.3% empty (essentially missing)",
+        "❌ Column 'Brand_stofve_rbruik_CC_(l/100k_m)' is 99.3% empty (essentially missing)",
+        "❌ Column 'Rempe_daal' is 99.6% empty (essentially missing)",
+        "❌ Column 'PTO_Durat_ion(%_)' is 99.7% empty (essentially missing)"
+      ],
+      "warnings": [
+        "⚠️ Column 'Max._snelhei_d_(km/h)' is 24.3% empty",
+        "⚠️ Column 'Duur_stationa_ir_(%)' is 39.8% empty",
+        "⚠️ Column 'Duur_zwaar_gasped_aalgebr_uik_(%)' is 38.3% empty",
+        "⚠️ Column 'Afstan_d_cruisec_ontrol_50-75_km/h_(%)' is 40.0% empty",
+        "⚠️ Column 'Station_air_PTO_%' is 28.7% empty",
+        "⚠️ Column 'Station_air_zonder_PTO_(%)' is 24.7% empty",
+        "⚠️ Column 'Station_air_verbrui_k_met_PTO_(l/hr)' is 45.9% empty",
+        "⚠️ Column 'DPA-_remscor_e_(%)' is 36.3% empty",
+        "⚠️ Column 'Afstan_d_cruisec_ontrol_>_75_km/h_(%)' is 49.9% empty"
+      ],
+      "positive_findings": []
+    },
+    "CONSISTENCY": {
+      "definition": "Values consistent across records, files, and time periods",
+      "score": 0,
+      "critical_issues": [],
+      "warnings": [
+        "⚠️ Inconsistent formatting in 'Voertuignaam' (length varies: 3-40)",
+        "⚠️ High skewness in 'Verbruik_(liter/100km)' (92.36) - potential data quality issue",
+        "⚠️ High skewness in 'Brandst_ofverbr_uik_(l/100_km)' (50.26) - potential data quality issue",
+        "⚠️ High skewness in 'Duur_stationa_ir_(%)' (4.19) - potential data quality issue",
+        "⚠️ High skewness in 'Duur_PTO_(%)' (6.44) - potential data quality issue",
+        "⚠️ High skewness in 'Duur_abrupt_remmen_(%)' (10.84) - potential data quality issue",
+        "⚠️ High skewness in 'Afstan_d_cruisec_ontrol_30-50_km/h_(%)' (15.38) - potential data quality issue",
+        "⚠️ High skewness in 'Afstan_d_cruisec_ontrol_50-75_km/h_(%)' (6.08) - potential data quality issue",
+        "⚠️ High skewness in 'Brandst_ofverbr_uik_CC_niet_actief_(l/100_km)' (50.12) - potential data quality issue",
+        "⚠️ High skewness in 'CO2-_emissie_(gr/km)' (94.15) - potential data quality issue",
+        "⚠️ High skewness in 'Station_air_PTO_%' (34.49) - potential data quality issue",
+        "⚠️ High skewness in 'Station_air_zonder_PTO_(%)' (5.32) - potential data quality issue",
+        "⚠️ High skewness in 'Station_air_verbrui_k_met_PTO_(l/hr)' (57.11) - potential data quality issue",
+        "⚠️ High skewness in 'Afstand_cruisec_ontrol_50-75_km/h_(%)' (7.14) - potential data quality issue",
+        "⚠️ High skewness in 'Brandst_ofverbr_uik_(l/100k_m)' (64.79) - potential data quality issue",
+        "⚠️ High skewness in 'Duur_station_air_(%)' (5.41) - potential data quality issue",
+        "⚠️ High skewness in 'PTO_Durati_on(%)' (5.07) - potential data quality issue",
+        "⚠️ High skewness in 'Duur_abrupt_remme_n_(%)' (18.19) - potential data quality issue",
+        "⚠️ High skewness in 'Afsta_nd_cruise_contro_l_30-_50_km/h_(%)' (8.21) - potential data quality issue",
+        "⚠️ High skewness in 'Brandst_ofverbr_uik_CC_niet_actief_(l/100k_m)' (59.40) - potential data quality issue",
+        "⚠️ High skewness in 'Statio_nair_verbru_ik_met_PTO_(l/hr)' (52.58) - potential data quality issue",
+        "⚠️ High skewness in 'Brandst_ofverbru_ik_(l/100km_)' (73.42) - potential data quality issue",
+        "⚠️ High skewness in 'Duur_abrupt_remm_en_(%)' (3.66) - potential data quality issue",
+        "⚠️ High skewness in 'Brandst_ofverbru_ik_CC_niet_actief_(l/100km_)' (73.42) - potential data quality issue",
+        "⚠️ High skewness in 'Statio_nair_PTO_%' (23.99) - potential data quality issue",
+        "⚠️ High skewness in 'Stationa_ir_verbruik_met_PTO_(l/hr)' (58.26) - potential data quality issue",
+        "⚠️ High skewness in 'Afstand_cruisec_ontrol_30-50_km/h_(%)' (11.09) - potential data quality issue",
+        "⚠️ High skewness in 'Afstand_cruiseco_ntrol_50-75_km/h_(%)' (6.64) - potential data quality issue",
+        "⚠️ High skewness in 'Afstand_cruiseco_ntrol_>_75_km/h_(%)' (26.59) - potential data quality issue",
+        "⚠️ High skewness in 'Stationa_ir_zonder_PTO_(%)' (13.37) - potential data quality issue",
+        "⚠️ High skewness in 'Afsta_nd_cruise_contr_ol_30-_50_km/h_(%)' (6.30) - potential data quality issue",
+        "⚠️ High skewness in 'Brandst_ofverbru_ik_(l/100_km)' (89.00) - potential data quality issue",
+        "⚠️ High skewness in 'Brandst_ofverbru_ik_CC_niet_actief_(l/100_km)' (90.75) - potential data quality issue",
+        "⚠️ High skewness in 'Duur_stationai_r_(%)' (18.49) - potential data quality issue",
+        "⚠️ High skewness in 'Station_air_verbruik_met_PTO_(l/hr)' (25.37) - potential data quality issue",
+        "⚠️ High skewness in 'Stati_onair_verbr_uik_met_PTO_(l/hr)' (13.73) - potential data quality issue",
+        "⚠️ High skewness in 'Brandst_ofverbru_ik_CC_niet_actief_(l/100k_m)' (31.86) - potential data quality issue",
+        "⚠️ High skewness in 'Afstan_d_cruise_contro_l_30-50_km/h_(%)' (8.73) - potential data quality issue",
+        "⚠️ High skewness in 'Statio_nair_verbr_uik_met_PTO_(l/hr)' (26.53) - potential data quality issue",
+        "⚠️ High skewness in 'Brandst_ofverbru_ik_(l/100k_m)' (12.34) - potential data quality issue",
+        "⚠️ High skewness in 'Afstand_cruiseco_ntrol_30-50_km/h_(%)' (9.30) - potential data quality issue",
+        "⚠️ High skewness in 'Afstan_d_cruise_contro_l_30-_50_km/h_(%)' (5.53) - potential data quality issue",
+        "⚠️ High skewness in 'Brandstof_verbruik_(l/100km)' (21.88) - potential data quality issue",
+        "⚠️ High skewness in 'Brandstof_verbruik_CC_niet_actief_(l/100km)' (21.88) - potential data quality issue",
+        "⚠️ High skewness in 'Brandst_ofverbr_uik_(liter/10_0km)' (19.40) - potential data quality issue",
+        "⚠️ High skewness in 'Duur_stationa_ir_(%)_(hh:mm_)' (3.23) - potential data quality issue",
+        "⚠️ High skewness in 'Brandst_ofverbr_uik_CC_niet_actief_(liter/10_0km)' (19.37) - potential data quality issue",
+        "⚠️ High skewness in 'Station_air_verbrui_k_met_PTO_(liter/1_00km)' (16.01) - potential data quality issue",
+        "⚠️ High skewness in 'CO2-emissie_(gr/km)' (17.85) - potential data quality issue",
+        "⚠️ High skewness in 'Brandstof_verbruik_(l/100_km)' (11.40) - potential data quality issue",
+        "⚠️ High skewness in 'Brandstof_verbruik_CC_niet_actief_(l/100_km)' (11.40) - potential data quality issue",
+        "⚠️ High skewness in 'PTO_Duratio_n(%)' (6.41) - potential data quality issue",
+        "⚠️ High skewness in 'Afsta_nd_cruis_econt_rol_30-50_km/h_(%)' (8.04) - potential data quality issue",
+        "⚠️ High skewness in 'Afstan_d_cruise_contro_l_50-75_km/h_(%)' (3.52) - potential data quality issue",
+        "⚠️ Daily distance avg (364.4) > total distance avg (355.2)"
+      ],
+      "positive_findings": []
+    },
+    "INTEGRITY": {
+      "definition": "Relational data is structurally correct",
+      "score": 46,
+      "critical_issues": [
+        "❌ Key field 'Kenteken' has 4337 null values (referential integrity risk)",
+        "❌ Key field 'Voertuignaam' has 63 null values (referential integrity risk)"
+      ],
+      "warnings": [
+        "⚠️ Low uniqueness in 'VIN': 1.4% unique values",
+        "⚠️ Low uniqueness in 'Kenteken': 1.3% unique values",
+        "⚠️ 4 columns expected to be numeric but are not"
+      ],
+      "positive_findings": []
+    },
+    "REASONABLENESS": {
+      "definition": "Values are reasonable and make business sense",
+      "score": 60,
+      "critical_issues": [
+        "❌ Invalid percentage in 'Duur_stationa_ir_(%)': 529 values outside 0-100% range",
+        "❌ Invalid percentage in 'Duur_abrupt_remmen_(%)': 372 values outside 0-100% range",
+        "❌ Invalid percentage in 'Duur_zwaar_gasped_aalgebr_uik_(%)': 2 values outside 0-100% range"
+      ],
+      "warnings": [
+        "⚠️ Unreasonable fuel consumption in 'Verbruik_(liter/100km)': 3690 values outside 5-50 L/100km range",
+        "⚠️ Unreasonable weight in 'Gemidd_elde_gewicht_(t)': 1197 values outside 3-50 tons"
+      ],
+      "positive_findings": []
+    },
+    "TIMELINESS": {
+      "definition": "Data is fresh and current",
+      "score": 100,
+      "critical_issues": [],
+      "warnings": [],
+      "positive_findings": []
+    },
+    "UNIQUENESS": {
+      "definition": "Records occur only once - no unwanted duplicates",
+      "score": 63,
+      "critical_issues": [],
+      "warnings": [
+        "⚠️ 49,991 duplicate values in key field 'VIN'",
+        "⚠️ 45,719 duplicate values in key field 'Kenteken'",
+        "⚠️ 18,678 duplicate values in key field 'Gemidd_elde_snelhei_d_(km/h)'",
+        "⚠️ 14,092 duplicate values in key field 'Gemidd_elde_gewich_t_(t)'",
+        "⚠️ 45,719 duplicate combinations on key fields"
+      ],
+      "positive_findings": [
+        "✅ No exact duplicate rows found"
+      ]
+    },
+    "VALIDITY": {
+      "definition": "Values comply with pre-defined business rules, formats, patterns, types",
+      "score": 85,
+      "critical_issues": [
+        "❌ 1 columns with corrupted names (excessive underscores)"
+      ],
+      "warnings": [],
+      "positive_findings": []
+    }
+  }
+}
